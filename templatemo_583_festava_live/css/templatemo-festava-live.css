@@ -10,6 +10,9 @@ https://templatemo.com/tm-583-festava-live
 /*---------------------------------------
   CUSTOM PROPERTIES ( VARIABLES )             
 -----------------------------------------*/
+*{
+    box-sizing: border-box;
+}
 :root {
   --white-color:                  #ffffff;
   --primary-color:                #F8CB2E;
@@ -413,14 +416,62 @@ strong {
   outline: none;
 }
 .contact_section {
-    margin: 5px;
-    border-radius: 10px;
-    width: 400px;
+    border-radius:10px;
+    width: 382px;
     height: 50px;
-    text-align: left ;
+    margin-bottom: 10px;
+    padding-left: 10px;
 }
+
+.for_div{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.contact_section2 {
+    width: 186px;
+    height: 50px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+:disabled{
+    color: black;
+    background-color: whitesmoke;
+}
+
+.contact_section3 {
+    border-radius:10px;
+    width: 382px;
+    height: 150px;
+    padding-left: 10px;
+    margin-bottom: 10px;
+
+}
+.contact_section4 {
+    border-radius:10px;
+    width: 70px;
+    height: 50px;
+    text-align: center;
+    font-size: large;
+
+}
+.contact_section5 {
+    font-size: large;
+    padding: 10px;
+    font-stretch: condensed;
+    border-radius:10px;
+    width: 303px;
+    height: 50px;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+
 #section_1{
     text-align: center;
+    margin-top: 100px;
 }
 
 .navbar-toggler:focus {
@@ -1024,4 +1075,23 @@ strong {
     font-size: 20px;
   }
 }
+
+
+.button_submit {
+
+
+
+    text-align: center;
+    border-radius: 10px;
+margin-top: 10px;
+    width: 100px;
+    height: 40px;
+    border-color: #c7460a;
+    border-radius:10px;
+    background-color:#c7460a;
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 150px;
+}
+
 
