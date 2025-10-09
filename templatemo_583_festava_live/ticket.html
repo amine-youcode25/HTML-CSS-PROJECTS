@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/html">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,7 +29,7 @@
     https://templatemo.com/tm-583-festava-live
 
     -->
-<body style="background-color:black;">
+<body >
 <main >
     <nav class="navbar navbar-expand-lg">
         <div class="container">
@@ -46,20 +46,11 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav align-items-lg-center ms-auto me-lg-5">
 
-                    <a class="nav-link " >Home</a>
-
-
-
-
-                    <a class="nav-link " >Artists</a>
-
-
-
-                    <a class="nav-link " >Schedule</a>
-
-
-                    <a class="nav-link ">Pricing</a>
-                    <a class="nav-link " >Contact</a>
+                    <a class="nav-link " href="index.html" >Home</a>
+                    <a class="nav-link" href="section2.html"  >Artists</a>
+                    <a class="nav-link" href="section3.html"  >Schedule</a>
+                    <a class="nav-link" href="section%204.html" >Pricing</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
 
 
 
@@ -70,8 +61,11 @@
         </div>
     </nav>
 
+    <h1 class="ticketpage">Buy Tickets</h1>
 
-        <div class = "box">
+<section class="box">
+
+
             <form class="ticket-form">
                 <label for="name">Nom Prenom:</label>
                 <input type="text" id="name" name="name" placeholder="Enter Votre Nom et Prenom" required>
@@ -81,18 +75,21 @@
 
                 <label for="ticket-type">Ticket Type :</label>
                 <select id="ticket-type" name="ticket-type" required>
-                    <option value="regular">Regular - $25</option>
-                    <option value="vip">VIP - $40</option>
-                    <option value="group">Table Service tickets - $200</option>
+                    <option value="regular">Early bird - 120$</option>
+                    <option value="vip">Standard - 240$</option>
                 </select>
 
                 <label for="quantity">Number of Tickets:</label>
-                <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
 
-                <button type="submit">BuY Ticket</button>
+                <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+                    <div>
+                <button class="button_submit2" type="submit">BuY Ticket</button>
+                    </div>
             </form>
-        </div>
-        <h2>Acheter Votre Ticket</h2>
+
+
+    </section>
+
 
 
 </main>
@@ -150,23 +147,25 @@
 
                 <ul class="site-footer-links">
                     <li class="site-footer-link-item">
-                        <a href="#" class="site-footer-link">Home</a>
+                        <a href="index.html" class="site-footer-link">Home</a>
+                    </li>
+
+
+
+                    <li class="site-footer-link-item">
+                        <a href="section2.html" class="site-footer-link">Artists</a>
                     </li>
 
                     <li class="site-footer-link-item">
-                        <a href="#" class="site-footer-link">About</a>
+                        <a href="section3.html" class="site-footer-link">Schedule</a>
                     </li>
 
                     <li class="site-footer-link-item">
-                        <a href="#" class="site-footer-link">Artists</a>
+                        <a href="section%204.html" class="site-footer-link">Pricing</a>
                     </li>
 
                     <li class="site-footer-link-item">
-                        <a href="#" class="site-footer-link">Schedule</a>
-                    </li>
-
-                    <li class="site-footer-link-item">
-                        <a href="#" class="site-footer-link">Pricing</a>
+                        <a href="contact.html" class="site-footer-link">Contact</a>
                     </li>
 
 
@@ -227,5 +226,6 @@
         </div>
     </div>
 </footer>
+
 </body>
 </html>
