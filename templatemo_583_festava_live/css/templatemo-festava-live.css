@@ -1078,9 +1078,6 @@ strong {
 
 
 .button_submit {
-
-
-
     text-align: center;
     border-radius: 10px;
 margin-top: 10px;
@@ -1093,5 +1090,31 @@ margin-top: 10px;
     color: #fff;
     margin-bottom: 150px;
 }
+.box{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: white;
+}
 
+.container-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+label{
+    display: block;
+}
+
+.ticket-form {
+    margin: 20px;
+    box-shadow: 0 0 10px black;
+    background: white;
+    border-radius: 10px;
+    height: 500px;
+    width: 400px;
+
+}
 
