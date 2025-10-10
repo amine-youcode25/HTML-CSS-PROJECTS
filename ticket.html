@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" xmlns="http://www.w3.org/1999/html">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,7 +29,7 @@
     https://templatemo.com/tm-583-festava-live
 
     -->
-<body style="background-color:black;">
+<body >
 <main >
     <header class="site-header">
         <div class="container">
@@ -44,15 +44,16 @@
             </div>
         </div>
     </header>
+
     <nav class="navbar navbar-expand-lg">
         <div class="container">
             <!--            <a class="navbar-brand" href="index.html">-->
             <!--                Festava Live-->
             <!--            </a>-->
 
-            <img src="images/last of us.png" class="logo1"/>
+            <img src="images/last%20of%20us.png" class="logo1"/>
 
-            <a href="ticket.html" class="btn custom-btn d-lg-none ms-auto me-4">Buy Ticket</a>
+            <a  class="btn custom-btn d-lg-none ms-auto me-4" href="">Buy Ticket</a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -61,51 +62,52 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav align-items-lg-center ms-auto me-lg-5">
 
-                    <a class="nav-link " href="../index.html" >Home</a>
+                    <a class="nav-link " href="index.html" >Home</a>
                     <a class="nav-link" href="section2.html"  >Artists</a>
                     <a class="nav-link" href="section3.html"  >Schedule</a>
-                    <a class="nav-link" href="section%204.html"  >Pricing</a>
-                    <a class="nav-link" href="contact.html" style="color: #FF4500" >Contact</a>
+                    <a class="nav-link" href="section%204.html" >Pricing</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
 
 
 
                 </ul>
 
-                <a href="ticket.html" class="btn custom-btn d-lg-block d-none">Buy Ticket</a>
+<!--                <a href="ticket.html" class="btn custom-btn d-lg-block d-none">Buy Ticket</a>-->
             </div>
         </div>
     </nav>
-    <section id="section_1">
 
-        <div class="container">
-            <h1  style="color: white;margin-top: 100px;margin-bottom: 50px">Contact Us</h1>
-        </div>
+    <h1 class="ticketpage" style="margin-top: 100px"   >Buy Tickets</h1>
 
+<section class="box">
 
 
-        <div class="for_div">
-        <input class="contact_section2" placeholder="First name" required>
-            <input class="contact_section2" placeholder="Second name" >
-        </div>
-        <div>
-        <input class="contact_section" type="email" placeholder="Email address" required>
-        </div>
+            <form class="ticket-form">
+                <label>First Name:</label>
+                <input type="text"  required class="ticket_page">
+                <label>Second Name:</label>
+                <input type="text" class="ticket_page" required>
 
-        <div>
-        <input class="contact_section4" type="tel"  value="+212"  disabled required>
-            <input class="contact_section5" type="text"   >
-        </div>
+                <label for="email">Address Email :</label>
+                <input class="ticket_page"   type="email" id="email" name="email" placeholder="example@email.com" required>
 
+                <label>Ticket Type :</label>
+                <select class="ticket_page" name="ticket-type" required>
+                    <option class="ticket_page" value="regular">Early bird - 120$</option>
+                    <option class="ticket_page" value="vip">Standard - 240$</option>
+                </select>
 
-        <textarea class="contact_section3" placeholder="your message" required></textarea>
-
-
-        <div>
-        <button class="button_submit" type="submit" >SUBMIT</button>
-        </div>
+                <label >Number of Tickets:</label>
+                <input type="number" class="ticket_page1" name="quantity" min="1" max="10" value="1" required>
+                    <div style="text-align: center;">
+                <button class="button_submit3" type="submit">BuY Ticket</button>
+                    </div>
+            </form>
 
 
     </section>
+
+
 
 </main>
 <footer class="site-footer">
@@ -162,7 +164,7 @@
 
                 <ul class="site-footer-links">
                     <li class="site-footer-link-item">
-                        <a href="../index.html" class="site-footer-link">Home</a>
+                        <a href="index.html" class="site-footer-link">Home</a>
                     </li>
 
 
