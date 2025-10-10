@@ -470,7 +470,7 @@ strong {
 
 #section_1{
     text-align: center;
-    margin-top: 100px;
+    margin-top: 50px;
 }
 
 .navbar-toggler:focus {
@@ -1096,15 +1096,23 @@ margin-top: 10px;
     width: 100px;
     height: 40px;
     border-color: #c7460a;
-    border-radius: 10px;
     background-color:#c7460a;
     font-size: 18px;
     color: #fff;
-    margin-top: 100px;
-    margin-left: 120px;
-
-
+    margin-top: 70px;
     }
+.button_submit3 {
+    text-align: center;
+    border-radius: 10px;
+    width: 100px;
+    height: 40px;
+    border-color: #c7460a;
+    background-color:#c7460a;
+    font-size: 18px;
+    color: #fff;
+    margin-top: 30px;
+}
+
 .event{
     color: white;
     margin-top: 50px;
@@ -1134,7 +1142,7 @@ label{
     box-shadow: 0 0 10px black;
     background: white;
     border-radius: 10px;
-    height: 500px;
+    height: 550px;
     width: 400px;
 
 }
@@ -1144,3 +1152,24 @@ label{
     margin-top: 20px;
     margin-bottom: 10px;
 }
+
+.ticket_page{
+    border-radius: 10px;
+    height: 40px;
+    background-color: ghostwhite;
+    margin-bottom: 15px;
+}
+.ticket_page1{
+    text-align: center;
+    border-radius: 5px;
+    height: 40px;
+    background-color: ghostwhite;
+    margin-bottom: 15px;
+}
+
+.logo1{
+        max-width: 12%;
+    height: auto;
+    display: block;
+}
+

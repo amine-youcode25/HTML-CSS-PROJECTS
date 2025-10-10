@@ -31,11 +31,27 @@
     -->
 <body >
 <main >
+    <header class="site-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-12 d-flex flex-wrap">
+                    <p class="d-flex me-4 mb-0">
+                        <i class="bi-person custom-icon me-2"></i>
+                        <strong class="text-dark">Welcome to Music Festival 2025</strong>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
     <nav class="navbar navbar-expand-lg">
         <div class="container">
-            <a class="navbar-brand" href="index.html">
-                Festava Live
-            </a>
+            <!--            <a class="navbar-brand" href="index.html">-->
+            <!--                Festava Live-->
+            <!--            </a>-->
+
+            <img src="images/last of us.png" class="logo1"/>
 
             <a  class="btn custom-btn d-lg-none ms-auto me-4" href="">Buy Ticket</a>
 
@@ -56,34 +72,35 @@
 
                 </ul>
 
-                <a href="ticket.html" class="btn custom-btn d-lg-block d-none">Buy Ticket</a>
+<!--                <a href="ticket.html" class="btn custom-btn d-lg-block d-none">Buy Ticket</a>-->
             </div>
         </div>
     </nav>
 
-    <h1 class="ticketpage">Buy Tickets</h1>
+    <h1 class="ticketpage" style="margin-top: 100px"   >Buy Tickets</h1>
 
 <section class="box">
 
 
             <form class="ticket-form">
-                <label for="name">Nom Prenom:</label>
-                <input type="text" id="name" name="name" placeholder="Enter Votre Nom et Prenom" required>
+                <label>First Name:</label>
+                <input type="text"  required class="ticket_page">
+                <label>Second Name:</label>
+                <input type="text" class="ticket_page" required>
 
                 <label for="email">Address Email :</label>
-                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                <input class="ticket_page"   type="email" id="email" name="email" placeholder="example@email.com" required>
 
-                <label for="ticket-type">Ticket Type :</label>
-                <select id="ticket-type" name="ticket-type" required>
-                    <option value="regular">Early bird - 120$</option>
-                    <option value="vip">Standard - 240$</option>
+                <label>Ticket Type :</label>
+                <select class="ticket_page" name="ticket-type" required>
+                    <option class="ticket_page" value="regular">Early bird - 120$</option>
+                    <option class="ticket_page" value="vip">Standard - 240$</option>
                 </select>
 
-                <label for="quantity">Number of Tickets:</label>
-
-                <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
-                    <div>
-                <button class="button_submit2" type="submit">BuY Ticket</button>
+                <label >Number of Tickets:</label>
+                <input type="number" class="ticket_page1" name="quantity" min="1" max="10" value="1" required>
+                    <div style="text-align: center;">
+                <button class="button_submit3" type="submit">BuY Ticket</button>
                     </div>
             </form>
 
@@ -226,6 +243,12 @@
         </div>
     </div>
 </footer>
+<!-- JAVASCRIPT FILES -->
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.sticky.js"></script>
+<script src="js/click-scroll.js"></script>
+<script src="js/custom.js"></script>
 
 </body>
 </html>
